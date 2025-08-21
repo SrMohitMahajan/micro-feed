@@ -1,17 +1,28 @@
 {
   "expo": {
-    "name": "micro-feed",
+    "name": "Micro Feed",
     "slug": "micro-feed",
     "version": "1.0.0",
+    "owner": "viditviionn",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "userInterfaceStyle": "automatic",
+    "extra": {
+      "eas": {
+        "projectId": "3964f218-3198-4546-b8e8-c4706989c086"
+      },
+      "supabaseUrl": "https://gvbvckbegdlategjqwgh.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd2YnZja2JlZ2RsYXRlZ2pxd2doIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTU1ODM1MTIsImV4cCI6MjA3MTE1OTUxMn0.zHgk79n-OwTjqfrXQKhPws7lXeDFRZXBR3uXVVBYDFU",
+      "router": {}
+    },
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true
     },
@@ -20,10 +31,14 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.viditviionn.microfeed"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": ["micro-feed", "exp"],
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
